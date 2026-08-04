@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projetar Imóveis | Link na Bio</title>
+<meta name="description" content="Projetar Imóveis - A imobiliária que mais cresce no Sul. Fale com um especialista, conheça nossos imóveis e a Projetar Construtora.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,5 90,35 50,95 10,35' fill='%237B1D3A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --vinho: #7B1D3A;
+    --vinho-light: #9E2B4C;
+    --vinho-dark: #5A1329;
+    --bg: #0E0B0C;
+    --bg-card: #171214;
+    --text: #F3EEEC;
+    --text-dim: #B9ABAE;
+    --hairline: rgba(255,255,255,0.10);
+  }
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  html,body{ height:100%; }
+  body{
+    font-family: 'Montserrat', sans-serif;
+    background:
+      radial-gradient(circle at 50% -10%, rgba(123,29,58,0.35), transparent 55%),
+      var(--bg);
+    color: var(--text);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding: 48px 20px 32px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap{
+    width:100%;
+    max-width: 440px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  .logo{
+    width:auto; height:78px;
+    margin-bottom: 18px;
+    filter: drop-shadow(0 4px 18px rgba(123,29,58,0.55));
+  }
+  h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 17px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--text);
+    margin-bottom: 6px;
+    text-align:center;
+  }
+  h1 span{ color: var(--vinho-light); }
+  .tagline{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12.5px;
+    letter-spacing: 1px;
+    color: var(--text-dim);
+    text-align:center;
+    margin-bottom: 8px;
+  }
+  .cities{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: var(--text-dim);
+    opacity:0.75;
+    text-align:center;
+    margin-bottom: 36px;
+  }
+  .cities b{ color: var(--text); font-weight:600; }
+
+  .links{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  a.btn{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    width:100%;
+    padding: 17px 20px;
+    border-radius: 14px;
+    text-decoration:none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15.5px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    border: 1px solid var(--hairline);
+    background: var(--bg-card);
+    color: var(--text);
+    transition: transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  a.btn:active{ transform: scale(0.98); }
+  a.btn .ic{
+    flex: 0 0 22px;
+    width:22px; height:22px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  a.btn .ic svg{ width:100%; height:100%; }
+  a.btn .label{ flex:1; }
+  a.btn .label small{
+    display:block;
+    font-weight:400;
+    font-size:11.5px;
+    color: var(--text-dim);
+    margin-top:2px;
+    letter-spacing:0.2px;
+  }
+  a.btn .arrow{
+    opacity:0.45;
+    font-size:16px;
+  }
+
+  a.btn.primary{
+    background: linear-gradient(135deg, var(--vinho-light), var(--vinho-dark));
+    border-color: transparent;
+    box-shadow: 0 8px 24px rgba(123,29,58,0.45);
+  }
+  a.btn.primary .label small{ color: rgba(255,255,255,0.75); }
+  a.btn.primary:hover{ filter: brightness(1.05); }
+
+  a.btn:not(.primary):hover{
+    border-color: rgba(123,29,58,0.6);
+    background: #1C1518;
+  }
+
+  footer{
+    margin-top: 40px;
+    text-align:center;
+    font-family: 'Montserrat', sans-serif;
+  }
+  .ig{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    color: var(--text-dim);
+    text-decoration:none;
+    font-size: 13px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--hairline);
+    margin-bottom: 18px;
+    transition: color .15s ease, border-color .15s ease;
+  }
+  .ig:hover{ color:var(--text); border-color: rgba(123,29,58,0.6); }
+  .ig svg{ width:15px; height:15px; }
+
+  .creci{
+    font-size: 10.5px;
+    line-height: 1.7;
+    color: var(--text-dim);
+    opacity: 0.6;
+    letter-spacing: 0.3px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="logo-icon.png" alt="Projetar Imóveis">
+
+    <h1>PROJETAR <span>IMÓVEIS</span></h1>
+    <div class="tagline">A imobiliária que mais cresce no Sul</div>
+    <div class="cities"><b>Araranguá</b> &nbsp;·&nbsp; <b>Criciúma</b> &nbsp;·&nbsp; <b>Sombrio</b></div>
+
+    <div class="links">
+      <a class="btn primary" href="https://wa.me/554885007999?text=Ol%C3%A1%2C%20vim%20do%20Instagram%20e%20gostaria%20de%20falar%20com%20um%20especialista" target="_blank" rel="noopener">
+        <span class="ic">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 2.667c-7.364 0-13.334 5.97-13.334 13.333 0 2.353.615 4.646 1.781 6.667L2.667 29.333l6.822-1.75a13.27 13.27 0 0 0 6.512 1.706h.006c7.363 0 13.333-5.97 13.333-13.333S23.364 2.667 16.001 2.667zm0 24.4h-.005a11.05 11.05 0 0 1-5.636-1.543l-.404-.24-4.049 1.038 1.08-3.945-.264-.405a11.02 11.02 0 0 1-1.694-5.905c0-6.096 4.964-11.06 11.077-11.06 2.958 0 5.738 1.154 7.828 3.247a11 11 0 0 1 3.243 7.822c-.004 6.096-4.968 11.06-11.076 11.06zm6.073-8.29c-.333-.167-1.966-.97-2.27-1.081-.305-.111-.527-.167-.75.166-.221.334-.86 1.082-1.054 1.304-.194.223-.389.25-.722.084-.333-.167-1.406-.518-2.678-1.652-.99-.883-1.659-1.974-1.853-2.307-.194-.334-.021-.514.146-.68.15-.15.333-.39.5-.585.166-.195.221-.334.333-.556.111-.223.055-.417-.028-.584-.083-.167-.75-1.807-1.028-2.474-.271-.65-.546-.562-.75-.573l-.639-.011c-.222 0-.583.083-.888.417-.305.333-1.166 1.14-1.166 2.78s1.194 3.226 1.36 3.448c.167.223 2.35 3.587 5.694 5.03.795.343 1.415.548 1.898.701.798.254 1.523.218 2.097.132.64-.095 1.966-.804 2.243-1.581.277-.777.277-1.443.194-1.581-.083-.14-.305-.223-.638-.39z"/></svg>
+        </span>
+        <span class="label">Falar no WhatsApp<small>Fale agora com um especialista</small></span>
+        <span class="arrow">›</span>
+      </a>
+
+      <a class="btn" href="https://projetarimoveis.com.br" target="_blank" rel="noopener">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+        </span>
+        <span class="label">Site da Projetar<small>Imóveis à venda e para alugar</small></span>
+        <span class="arrow">›</span>
+      </a>
+
+      <a class="btn" href="https://construtora.projetarimoveis.com.br" target="_blank" rel="noopener">
+        <span class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="7" width="9" height="14"/><rect x="13" y="3" width="7" height="18"/><path d="M7 11h.01M7 14h.01M7 17h.01M16 6h.01M16 9h.01M16 12h.01M16 15h.01"/></svg>
+        </span>
+        <span class="label">Projetar Construtora<small>Construa sua casa com a gente</small></span>
+        <span class="arrow">›</span>
+      </a>
+    </div>
+
+    <footer>
+      <a class="ig" href="https://instagram.com/projetarimoveisoficial" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+        @projetarimoveisoficial
+      </a>
+      <div class="creci">
+        CRECI 2709J — Araranguá &nbsp;|&nbsp; CRECI 6445J — Criciúma &nbsp;|&nbsp; CRECI 2709JF1 — Sombrio
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
